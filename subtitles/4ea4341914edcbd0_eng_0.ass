@@ -1,0 +1,440 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.20,0:00:03.90,Default,,0,0,0,,♪ POWER RANGERS ♪
+Dialogue: 0,0:00:03.90,0:00:05.47,Default,,0,0,0,,♪ ROAR ♪
+Dialogue: 0,0:00:05.47,0:00:07.50,Default,,0,0,0,,♪ THERE'S A LIGHT\N        IN THE DISTANCE ♪
+Dialogue: 0,0:00:07.51,0:00:10.14,Default,,0,0,0,,♪ SEE THEM COMING CLOSER ♪
+Dialogue: 0,0:00:10.14,0:00:12.74,Default,,0,0,0,,♪ WITH THE FORCE OF AGES ♪
+Dialogue: 0,0:00:12.75,0:00:15.35,Default,,0,0,0,,♪ CENTURIES GONE BY ♪
+Dialogue: 0,0:00:15.35,0:00:17.95,Default,,0,0,0,,♪ PROTECTORS OF THE RIGHT ♪
+Dialogue: 0,0:00:17.95,0:00:21.12,Default,,0,0,0,,♪ DEFENDERS SWORN TO FIGHT ♪
+Dialogue: 0,0:00:21.12,0:00:23.69,Default,,0,0,0,,♪ DINO RANGERS ROAR ♪
+Dialogue: 0,0:00:23.69,0:00:25.19,Default,,0,0,0,,♪ POWER RANGERS SCORE ♪
+Dialogue: 0,0:00:25.19,0:00:28.16,Default,,0,0,0,,♪ SAVE US\N     FROM THESE EVIL FORCES ♪
+Dialogue: 0,0:00:28.16,0:00:30.53,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:00:30.53,0:00:35.23,Default,,0,0,0,,♪ VICTORY IS OURS\N          FOREVERMORE ♪
+Dialogue: 0,0:00:35.24,0:00:37.34,Default,,0,0,0,,♪ PROTECTORS OF THE RIGHT ♪
+Dialogue: 0,0:00:37.34,0:00:40.21,Default,,0,0,0,,♪ DEFENDERS SWORN TO FIGHT ♪
+Dialogue: 0,0:00:40.21,0:00:43.38,Default,,0,0,0,,♪ DINO RANGERS ROAR ♪
+Dialogue: 0,0:00:43.38,0:00:46.31,Default,,0,0,0,,♪ POWER RANGERS SCORE ♪
+Dialogue: 0,0:00:46.31,0:00:48.88,Default,,0,0,0,,♪ SAVE US\N     FROM THESE EVIL FORCES ♪
+Dialogue: 0,0:00:48.88,0:00:51.25,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:00:51.25,0:00:53.18,Default,,0,0,0,,♪ DINO RANGERS WIN ♪
+Dialogue: 0,0:00:53.19,0:00:56.16,Default,,0,0,0,,♪ POWER FROM WITHIN ♪
+Dialogue: 0,0:00:56.16,0:00:58.49,Default,,0,0,0,,♪ VICTORY IS OURS\N          FOREVERMORE ♪
+Dialogue: 0,0:00:58.49,0:01:02.09,Default,,0,0,0,,♪ POWER RANGERS\N          DINO THUNDER ♪
+Dialogue: 0,0:01:02.10,0:01:03.57,Default,,0,0,0,,COME ON, GUYS!
+Dialogue: 0,0:01:03.56,0:01:06.20,Default,,0,0,0,,HE'S DESTROYING THE CITY!
+Dialogue: 0,0:01:07.53,0:01:09.80,Default,,0,0,0,,OKAY, IT'S ZORD TIME!
+Dialogue: 0,0:01:32.49,0:01:33.56,Default,,0,0,0,,All: ON-LINE!
+Dialogue: 0,0:01:35.73,0:01:37.96,Default,,0,0,0,,WHAT ARE YOU LOOKING AT?
+Dialogue: 0,0:01:37.97,0:01:40.70,Default,,0,0,0,,HOW ABOUT A LITTLE VACATION?
+Dialogue: 0,0:01:40.70,0:01:43.77,Default,,0,0,0,,SEE YA!
+Dialogue: 0,0:01:46.64,0:01:50.41,Default,,0,0,0,,NOW YOU HAVE\N AN ICY DISPOSITION!
+Dialogue: 0,0:01:50.41,0:01:53.01,Default,,0,0,0,,HA HA HA HA!
+Dialogue: 0,0:01:53.01,0:01:54.14,Default,,0,0,0,,I'M FREEZING.
+Dialogue: 0,0:01:54.15,0:01:55.35,Default,,0,0,0,,THIS GIVES NEW MEANING\N          TO THE PHRASE
+Dialogue: 0,0:01:55.35,0:01:56.52,Default,,0,0,0,,"CHILLIN' LIKE A VILLAIN."
+Dialogue: 0,0:01:56.52,0:01:57.49,Default,,0,0,0,,COME ON, FOCUS!
+Dialogue: 0,0:02:03.62,0:02:05.32,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:02:07.43,0:02:09.50,Default,,0,0,0,,HOW ABOUT\N            A LITTLE PTERA-RANG?
+Dialogue: 0,0:02:16.20,0:02:18.67,Default,,0,0,0,,SPOILSPORT!
+Dialogue: 0,0:02:18.67,0:02:19.90,Default,,0,0,0,,TRICERA FIST!
+Dialogue: 0,0:02:30.28,0:02:32.71,Default,,0,0,0,,OH, YEAH.
+Dialogue: 0,0:02:32.72,0:02:34.39,Default,,0,0,0,,GOOD ONE!\N           DINO DRILL!
+Dialogue: 0,0:02:46.93,0:02:48.40,Default,,0,0,0,,YEAH! WE'RE ROLLING NOW!
+Dialogue: 0,0:02:48.40,0:02:49.67,Default,,0,0,0,,NO DOUBT.
+Dialogue: 0,0:02:49.67,0:02:50.70,Default,,0,0,0,,GIVE IT UP, MESOGOG.
+Dialogue: 0,0:02:50.70,0:02:52.33,Default,,0,0,0,,WE'RE NOT GOING\N            ANYWHERE.
+Dialogue: 0,0:02:52.34,0:02:54.51,Default,,0,0,0,,Zeltrax: OH, NO?
+Dialogue: 0,0:02:54.51,0:02:58.05,Default,,0,0,0,,[ Groans ] ARE YOU GOING\N   TO TELL HIM OR AM I?
+Dialogue: 0,0:02:58.05,0:03:01.28,Default,,0,0,0,,I CANNOT BEAR TO BRING\N     MY MASTER SUCH DISMAL NEWS.
+Dialogue: 0,0:03:01.28,0:03:03.48,Default,,0,0,0,,HE HAS BEEN\N                LIKE A FATHER.
+Dialogue: 0,0:03:03.48,0:03:05.41,Default,,0,0,0,,HE DESERVES BETTER.
+Dialogue: 0,0:03:05.42,0:03:06.85,Default,,0,0,0,,HOLD IT.
+Dialogue: 0,0:03:06.85,0:03:08.75,Default,,0,0,0,,DON'T YOU THINK WE'VE\N   FAILED ENOUGH FOR ONE DAY?
+Dialogue: 0,0:03:08.76,0:03:12.00,Default,,0,0,0,,WE HAVE BEEN BETRAYED\N          BY INFERIOR CREATURES.
+Dialogue: 0,0:03:11.99,0:03:13.62,Default,,0,0,0,,OUR ONLY HOPE\N               IS TO BUILD ONE
+Dialogue: 0,0:03:13.63,0:03:15.36,Default,,0,0,0,,FROM SUPERIOR RESOURCES\N                 LIKE ME.
+Dialogue: 0,0:03:15.36,0:03:18.33,Default,,0,0,0,,YOU'RE A SUPERIOR RESOURCE?
+Dialogue: 0,0:03:18.33,0:03:19.96,Default,,0,0,0,,WITH THE ADDITION\N                OF THE POWERS
+Dialogue: 0,0:03:19.97,0:03:22.17,Default,,0,0,0,,I HAVE PROGRAMMED\N       INTO THE GENO-RANDOMIZER,
+Dialogue: 0,0:03:22.17,0:03:23.94,Default,,0,0,0,,I WILL BE INVINCIBLE.
+Dialogue: 0,0:03:23.94,0:03:26.94,Default,,0,0,0,,FINE. GO ON, THEN.
+Dialogue: 0,0:03:26.94,0:03:29.27,Default,,0,0,0,,YOU HAVE NO OBJECTION?
+Dialogue: 0,0:03:29.28,0:03:31.65,Default,,0,0,0,,IF IT WORKS, WE WILL\N DESTROY THE POWER RANGERS.
+Dialogue: 0,0:03:31.64,0:03:34.71,Default,,0,0,0,,IF IT DOESN'T,\NIT WILL PROBABLY DESTROY YOU.
+Dialogue: 0,0:03:34.71,0:03:38.58,Default,,0,0,0,,EITHER WAY, MY DAY\NDOESN'T END UP TOO BADLY.
+Dialogue: 0,0:03:38.59,0:03:40.22,Default,,0,0,0,,YOU'LL SEE.
+Dialogue: 0,0:03:40.22,0:03:42.22,Default,,0,0,0,,ACTIVATE.
+Dialogue: 0,0:03:50.93,0:03:52.83,Default,,0,0,0,,IT'S DONE!\N     WELL?
+Dialogue: 0,0:03:52.83,0:03:55.03,Default,,0,0,0,,I FEEL...THE SAME.
+Dialogue: 0,0:03:55.04,0:03:56.81,Default,,0,0,0,,HMM.
+Dialogue: 0,0:03:56.80,0:03:58.17,Default,,0,0,0,,BUT I FEEL ALIVE!
+Dialogue: 0,0:03:59.34,0:04:00.81,Default,,0,0,0,,FATHER...
+Dialogue: 0,0:04:00.81,0:04:02.18,Default,,0,0,0,,HUH?
+Dialogue: 0,0:04:02.18,0:04:03.48,Default,,0,0,0,,I AM HERE TO SERVE YOU.
+Dialogue: 0,0:04:03.48,0:04:04.48,Default,,0,0,0,,"FATHER"?
+Dialogue: 0,0:04:04.48,0:04:05.41,Default,,0,0,0,,HUH?
+Dialogue: 0,0:04:08.18,0:04:09.58,Default,,0,0,0,,AW, MAN.
+Dialogue: 0,0:04:15.39,0:04:18.02,Default,,0,0,0,,TRENT,\N          I GOT TO GO HOME SOON.
+Dialogue: 0,0:04:18.03,0:04:19.40,Default,,0,0,0,,YOU GOING TO BE ABLE\N       TO SCROUNGE A FEW MINUTES
+Dialogue: 0,0:04:19.39,0:04:20.76,Default,,0,0,0,,FOR OUR GOVERNMENT PROJECT?
+Dialogue: 0,0:04:20.76,0:04:21.89,Default,,0,0,0,,I'M REALLY SORRY, ETHAN.
+Dialogue: 0,0:04:21.90,0:04:23.10,Default,,0,0,0,,WE JUST GOT SLAMMED\N   ALL OF A SUDDEN.
+Dialogue: 0,0:04:23.10,0:04:25.87,Default,,0,0,0,,WAITER, ORDER UP!\N                    HELLO?
+Dialogue: 0,0:04:25.87,0:04:26.87,Default,,0,0,0,,HA HA HA HA.
+Dialogue: 0,0:04:26.87,0:04:28.00,Default,,0,0,0,,WAITER?!
+Dialogue: 0,0:04:28.00,0:04:29.57,Default,,0,0,0,,YOU KNOW WHAT?\N YOU DO WHAT YOU GOT TO DO.
+Dialogue: 0,0:04:29.57,0:04:30.60,Default,,0,0,0,,WAITER, HELLO!
+Dialogue: 0,0:04:30.60,0:04:31.77,Default,,0,0,0,,I'LL FIND SOMETHING
+Dialogue: 0,0:04:31.77,0:04:33.37,Default,,0,0,0,,TO KEEP ME BUSY\N UNTIL YOU GET A BREAK.
+Dialogue: 0,0:04:33.37,0:04:35.14,Default,,0,0,0,,THAT'D BE GREAT.
+Dialogue: 0,0:04:35.14,0:04:36.64,Default,,0,0,0,,WAITER?! HELLO!
+Dialogue: 0,0:04:36.64,0:04:38.21,Default,,0,0,0,,YO, CASS, LOOK,
+Dialogue: 0,0:04:38.21,0:04:40.95,Default,,0,0,0,,I DON'T THINK THEY REALLY LIKE\N  THE WHOLE, MM, CLICKY THING.
+Dialogue: 0,0:04:40.95,0:04:42.15,Default,,0,0,0,,WELL, YOU SEE, MY BROTHER,\N   HE'S A WAITER, AND --
+Dialogue: 0,0:04:42.15,0:04:44.45,Default,,0,0,0,,SAVE IT\N        FOR YOUR MEMOIRS, DEVIN.
+Dialogue: 0,0:04:44.45,0:04:46.78,Default,,0,0,0,,EVERY SECOND MY DECAF LATTE\N           SITS AT THE BAR,
+Dialogue: 0,0:04:46.79,0:04:49.29,Default,,0,0,0,,IT LOSES FOAM, AND I HATE IT\N         WHEN THEY LOSE FOAM.
+Dialogue: 0,0:04:49.29,0:04:51.19,Default,,0,0,0,,THERE YOU GO.\N         ONE DECAF LATTE.
+Dialogue: 0,0:04:51.19,0:04:52.56,Default,,0,0,0,,OH, THANKS.
+Dialogue: 0,0:04:52.56,0:04:55.03,Default,,0,0,0,,YOU KNOW, DOING THIS\N    GOVERNMENT IN ACTION PROJECT
+Dialogue: 0,0:04:55.03,0:04:56.30,Default,,0,0,0,,HAS LEFT ME\N               TOTALLY PARCHED.
+Dialogue: 0,0:04:56.30,0:04:58.57,Default,,0,0,0,,THAT'S NICE.
+Dialogue: 0,0:04:58.57,0:04:59.70,Default,,0,0,0,,HEY, LOOK, TRENT,
+Dialogue: 0,0:04:59.70,0:05:01.43,Default,,0,0,0,,LOOK, I HATE\N  TO BE A REAL DRAG,
+Dialogue: 0,0:05:01.44,0:05:02.87,Default,,0,0,0,,BUT, YOU KNOW...\N     [ Whistles ]
+Dialogue: 0,0:05:02.87,0:05:04.14,Default,,0,0,0,,AW, MAN,\N          YOUR SMOOTHIE.
+Dialogue: 0,0:05:04.14,0:05:05.41,Default,,0,0,0,,GOT IT.
+Dialogue: 0,0:05:05.41,0:05:06.88,Default,,0,0,0,,SORRY, DEV.\N       I'LL BE RIGHT BACK.
+Dialogue: 0,0:05:06.87,0:05:08.84,Default,,0,0,0,,THANKS, TRENT.
+Dialogue: 0,0:05:08.84,0:05:10.24,Default,,0,0,0,,Cassidy: WHATEVER.
+Dialogue: 0,0:05:10.24,0:05:12.01,Default,,0,0,0,,[ ETHAN CHUCKLING ]
+Dialogue: 0,0:05:12.01,0:05:13.41,Default,,0,0,0,,[ SCREAMING NOISE ]\N                          AAH!
+Dialogue: 0,0:05:13.41,0:05:14.81,Default,,0,0,0,,OOH.
+Dialogue: 0,0:05:14.81,0:05:16.28,Default,,0,0,0,,DID YOU HEAR THAT?
+Dialogue: 0,0:05:16.28,0:05:18.15,Default,,0,0,0,,UM, YEAH,\N IT WOULD BE HARD NOT TO.
+Dialogue: 0,0:05:18.15,0:05:20.35,Default,,0,0,0,,[ SCREAMING NOISE ]\N         AAH! OOH! MAKE IT STOP!
+Dialogue: 0,0:05:20.35,0:05:22.95,Default,,0,0,0,,HAVING FUN?
+Dialogue: 0,0:05:22.96,0:05:26.00,Default,,0,0,0,,UH, YEAH, I AM.
+Dialogue: 0,0:05:25.99,0:05:29.89,Default,,0,0,0,,OKAY, I'M STOPPING.
+Dialogue: 0,0:05:29.90,0:05:32.53,Default,,0,0,0,,[ SCREAMING NOISE ]
+Dialogue: 0,0:05:32.53,0:05:34.30,Default,,0,0,0,,HA HA.
+Dialogue: 0,0:05:34.30,0:05:36.00,Default,,0,0,0,,HEE HEE HEE HEE.
+Dialogue: 0,0:05:37.44,0:05:39.47,Default,,0,0,0,,DAD, WHAT ARE YOU\N                 DOING HERE?
+Dialogue: 0,0:05:39.47,0:05:41.44,Default,,0,0,0,,I THOUGHT I'D GIVE YOU\NA RIDE HOME. YOU READY?
+Dialogue: 0,0:05:41.44,0:05:42.74,Default,,0,0,0,,I DON'T THINK\N          I CAN LEAVE RIGHT NOW.
+Dialogue: 0,0:05:42.74,0:05:44.11,Default,,0,0,0,,I'M IN THE MIDDLE\N                   OF WORK.
+Dialogue: 0,0:05:44.11,0:05:46.11,Default,,0,0,0,,LOOK, SON, I DON'T MEAN THIS\N    TO SOUND, UM, ELITIST,
+Dialogue: 0,0:05:46.11,0:05:47.94,Default,,0,0,0,,BUT DON'T YOU THINK\NA MANAGERIAL POSITION
+Dialogue: 0,0:05:47.95,0:05:49.32,Default,,0,0,0,,WOULD SUIT YOU BETTER?
+Dialogue: 0,0:05:49.32,0:05:50.92,Default,,0,0,0,,I MEAN, COME ON,\NALL THIS RUNNING AROUND
+Dialogue: 0,0:05:50.92,0:05:53.52,Default,,0,0,0,,SLINGING MILKSHAKES, IT DOESN'T\N    REALLY SCREAM "MERCER."
+Dialogue: 0,0:05:53.52,0:05:54.75,Default,,0,0,0,,DAD, I LIKE\N                WORKING HERE,
+Dialogue: 0,0:05:54.75,0:05:56.65,Default,,0,0,0,,AND BESIDES,\N             I'M IN HIGH SCHOOL.
+Dialogue: 0,0:05:56.66,0:05:57.96,Default,,0,0,0,,THIS IS WHAT KIDS DO.
+Dialogue: 0,0:05:57.96,0:05:59.29,Default,,0,0,0,,RIGHT.
+Dialogue: 0,0:05:59.29,0:06:01.46,Default,,0,0,0,,WELL, IT'S NOT WHAT I DID.
+Dialogue: 0,0:06:01.46,0:06:04.16,Default,,0,0,0,,ANYWAY,\N LET ME THINK ABOUT IT.
+Dialogue: 0,0:06:04.16,0:06:05.86,Default,,0,0,0,,MAYBE WE CAN, UH...
+Dialogue: 0,0:06:05.87,0:06:08.51,Default,,0,0,0,,COME UP WITH A COMPROMISE\N  WE CAN BOTH LIVE WITH.
+Dialogue: 0,0:06:08.50,0:06:10.97,Default,,0,0,0,,DAD, I'M FINE.
+Dialogue: 0,0:06:10.97,0:06:12.54,Default,,0,0,0,,I'LL SEE YOU AT HOME.
+Dialogue: 0,0:06:12.54,0:06:15.34,Default,,0,0,0,,OKAY. SEE YA.
+Dialogue: 0,0:06:15.34,0:06:16.81,Default,,0,0,0,,UH, DEV?
+Dialogue: 0,0:06:16.81,0:06:18.18,Default,,0,0,0,,OH, HEY, TRENT,
+Dialogue: 0,0:06:18.18,0:06:19.68,Default,,0,0,0,,LOOK, I, UH, JUST FIGURED\N          I WOULD MAKE MY OWN.
+Dialogue: 0,0:06:19.68,0:06:20.81,Default,,0,0,0,,IS THAT OKAY?
+Dialogue: 0,0:06:20.81,0:06:21.91,Default,,0,0,0,,WHY NOT?
+Dialogue: 0,0:06:21.92,0:06:23.92,Default,,0,0,0,,YUM. YEAH.
+Dialogue: 0,0:06:23.92,0:06:25.35,Default,,0,0,0,,AND THERE.
+Dialogue: 0,0:06:27.29,0:06:29.32,Default,,0,0,0,,WHOA! OH!
+Dialogue: 0,0:06:29.32,0:06:32.02,Default,,0,0,0,,FATHER, I AWAIT\N                YOUR COMMAND.
+Dialogue: 0,0:06:32.03,0:06:33.46,Default,,0,0,0,,TELL ME\N            HOW I MAY SERVE YOU.
+Dialogue: 0,0:06:33.46,0:06:36.96,Default,,0,0,0,,HAVE YOU FIGURED OUT\N WHY HE CALLS YOU FATHER YET?
+Dialogue: 0,0:06:36.96,0:06:38.49,Default,,0,0,0,,NOT YET.
+Dialogue: 0,0:06:38.50,0:06:40.03,Default,,0,0,0,,BUT CLEARLY\N        HIS BLIND DEVOTION
+Dialogue: 0,0:06:40.03,0:06:42.23,Default,,0,0,0,,IS SOMETHING WE CAN USE\N        TO OUR ADVANTAGE.
+Dialogue: 0,0:06:42.24,0:06:43.84,Default,,0,0,0,,AND HOW WOULD THAT BE?
+Dialogue: 0,0:06:43.84,0:06:46.68,Default,,0,0,0,,MY SON...\N                     YES?
+Dialogue: 0,0:06:46.67,0:06:48.07,Default,,0,0,0,,THE TIME HAS COME FOR YOU\N TO FULFILL YOUR FAMILY DESTINY.
+Dialogue: 0,0:06:48.08,0:06:50.38,Default,,0,0,0,,I AM READY, FATHER.
+Dialogue: 0,0:06:50.38,0:06:53.45,Default,,0,0,0,,THROUGH THAT INVISIPORTAL,\NYOU WILL FIND DR. THOMAS OLIVER.
+Dialogue: 0,0:06:53.45,0:06:55.55,Default,,0,0,0,,WAIT FOR HIM,\N     FOLLOW HIM,
+Dialogue: 0,0:06:55.55,0:06:58.15,Default,,0,0,0,,THEN DESTROY HIM.
+Dialogue: 0,0:06:58.15,0:07:01.72,Default,,0,0,0,,YOU ORDER IT,\N   AND IT SHALL BE DONE, FATHER.
+Dialogue: 0,0:07:01.72,0:07:02.72,Default,,0,0,0,,YOU SEE?
+Dialogue: 0,0:07:02.72,0:07:04.52,Default,,0,0,0,,THANKS FOR THE RIDE HOME,\N          DR. O.
+Dialogue: 0,0:07:04.52,0:07:06.09,Default,,0,0,0,,DAD WOULD HAVE FREAKED\NIF I GOT HOME LATE AGAIN.
+Dialogue: 0,0:07:06.09,0:07:07.32,Default,,0,0,0,,NO PROBLEM.
+Dialogue: 0,0:07:07.33,0:07:08.86,Default,,0,0,0,,HEY, SPEAKING OF YOUR DAD,
+Dialogue: 0,0:07:08.86,0:07:10.46,Default,,0,0,0,,THERE'S SOMETHING\N            I'VE BEEN WONDERING.
+Dialogue: 0,0:07:10.46,0:07:12.56,Default,,0,0,0,,ALL THOSE YEARS\N       WORKING WITH YOUR FATHER,
+Dialogue: 0,0:07:12.57,0:07:16.07,Default,,0,0,0,,AND, UH, HE NEVER MENTIONED\N            HE HAD A SON.
+Dialogue: 0,0:07:16.07,0:07:17.40,Default,,0,0,0,,HE DIDN'T.
+Dialogue: 0,0:07:17.40,0:07:19.33,Default,,0,0,0,,YOU KNOW,\N  HAVE ONE, THAT IS.
+Dialogue: 0,0:07:19.34,0:07:20.61,Default,,0,0,0,,HIM AND MY REAL PARENTS
+Dialogue: 0,0:07:20.61,0:07:22.11,Default,,0,0,0,,WORKED TOGETHER ON A DIG\N     A FEW YEARS AGO.
+Dialogue: 0,0:07:22.11,0:07:23.91,Default,,0,0,0,,THERE WAS A CAVE-IN.
+Dialogue: 0,0:07:23.91,0:07:25.88,Default,,0,0,0,,MY PARENTS NEVER GOT OUT.
+Dialogue: 0,0:07:25.88,0:07:27.65,Default,,0,0,0,,I'M SORRY TO HEAR THAT.
+Dialogue: 0,0:07:27.65,0:07:29.48,Default,,0,0,0,,YEAH, HE'S BEEN GREAT,\N        THOUGH.
+Dialogue: 0,0:07:29.48,0:07:31.58,Default,,0,0,0,,HE'S TAKEN ME IN,\N GIVEN ME EVERYTHING --
+Dialogue: 0,0:07:31.59,0:07:33.39,Default,,0,0,0,,YOU KNOW,\N   A HOME, A LIFE.
+Dialogue: 0,0:07:33.39,0:07:35.22,Default,,0,0,0,,NOT A LOT OF PEOPLE\NWOULD HAVE DONE THAT.
+Dialogue: 0,0:07:35.22,0:07:38.05,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:07:44.30,0:07:45.23,Default,,0,0,0,,WHAT THE...
+Dialogue: 0,0:07:47.50,0:07:49.70,Default,,0,0,0,,TRENT, LOOK.\N               DO YOU SEE A...
+Dialogue: 0,0:07:49.70,0:07:52.44,Default,,0,0,0,,A BIG GOLD GUY\NRUNNING, LIKE, 50 MILES AN HOUR
+Dialogue: 0,0:07:52.44,0:07:54.41,Default,,0,0,0,,RIGHT BEHIND US?
+Dialogue: 0,0:07:56.34,0:07:58.14,Default,,0,0,0,,WHOA.
+Dialogue: 0,0:07:58.15,0:08:00.92,Default,,0,0,0,,Trent: WHAT IS THAT THING?
+Dialogue: 0,0:08:00.91,0:08:02.41,Default,,0,0,0,,OH, MAN.
+Dialogue: 0,0:08:02.42,0:08:04.12,Default,,0,0,0,,MY INSURANCE COMPANY'S\N NEVER GOING TO BUY THIS.
+Dialogue: 0,0:08:06.12,0:08:08.62,Default,,0,0,0,,WHICH ONE OF YOU\N    IS DR. OLIVER?
+Dialogue: 0,0:08:08.62,0:08:11.62,Default,,0,0,0,,UH...\N        THAT'D BE ME.
+Dialogue: 0,0:08:11.63,0:08:14.06,Default,,0,0,0,,THEN PREPARE\N   FOR YOUR DEMISE.
+Dialogue: 0,0:08:16.96,0:08:18.29,Default,,0,0,0,,YOU'RE MINE.
+Dialogue: 0,0:08:36.15,0:08:37.85,Default,,0,0,0,,BETTER CALL FOR BACKUP.
+Dialogue: 0,0:08:37.85,0:08:40.48,Default,,0,0,0,,YOU MUST BE DESTROYED.
+Dialogue: 0,0:08:40.49,0:08:41.59,Default,,0,0,0,,NO! AAH!
+Dialogue: 0,0:08:45.59,0:08:48.13,Default,,0,0,0,,NO, TRENT, STAY BACK!
+Dialogue: 0,0:08:48.13,0:08:49.10,Default,,0,0,0,,I CAN HELP!
+Dialogue: 0,0:08:53.87,0:08:55.20,Default,,0,0,0,,TRENT!
+Dialogue: 0,0:08:57.20,0:08:58.43,Default,,0,0,0,,AAH! [ Groans ]
+Dialogue: 0,0:09:19.73,0:09:21.33,Default,,0,0,0,,ARE YOU OKAY?\N      YEAH.
+Dialogue: 0,0:09:23.86,0:09:25.49,Default,,0,0,0,,TRENT? ARE YOU ALL RIGHT?
+Dialogue: 0,0:09:25.50,0:09:28.00,Default,,0,0,0,,YEAH, WHA--\NHEY, HOW DO YOU KNOW MY NAME?
+Dialogue: 0,0:09:28.00,0:09:29.30,Default,,0,0,0,,UH...
+Dialogue: 0,0:09:36.28,0:09:37.98,Default,,0,0,0,,I WAS WONDERING\N         WHEN YOU WOULD SHOW UP.
+Dialogue: 0,0:09:37.98,0:09:39.35,Default,,0,0,0,,HUH.
+Dialogue: 0,0:09:39.35,0:09:41.18,Default,,0,0,0,,YOU -- RETURN\N         WITH ME AT ONCE.
+Dialogue: 0,0:09:41.18,0:09:43.18,Default,,0,0,0,,BUT, FATHER,\NMY MISSION IS NOT COMPLETE.
+Dialogue: 0,0:09:43.18,0:09:45.18,Default,,0,0,0,,NOW. DO AS YOU'RE TOLD.
+Dialogue: 0,0:09:45.19,0:09:46.92,Default,,0,0,0,,YES, FATHER.
+Dialogue: 0,0:09:46.92,0:09:49.42,Default,,0,0,0,,"FATHER"?\N            DID HE JUST CALL HIM\N                  "FATHER"?
+Dialogue: 0,0:09:49.42,0:09:51.15,Default,,0,0,0,,I THINK SO.
+Dialogue: 0,0:09:51.16,0:09:52.69,Default,,0,0,0,,Elsa: WELL,\N   THAT WENT WELL.
+Dialogue: 0,0:09:52.69,0:09:54.32,Default,,0,0,0,,LET ME GUESS --
+Dialogue: 0,0:09:54.33,0:09:56.00,Default,,0,0,0,,YOU'RE GOING\NTO MAKE HIM STRONGER?
+Dialogue: 0,0:09:56.00,0:09:58.77,Default,,0,0,0,,LISTEN, UNLESS YOU HAVE\N           A BETTER SUGGESTION,
+Dialogue: 0,0:09:58.76,0:10:02.00,Default,,0,0,0,,I'D ADVISE YOU TO STEP BACK\N       AND STAY OUT OF THE WAY.
+Dialogue: 0,0:10:02.00,0:10:03.00,Default,,0,0,0,,FINE.
+Dialogue: 0,0:10:03.00,0:10:04.40,Default,,0,0,0,,JUST DON'T COME CRYING TO ME
+Dialogue: 0,0:10:04.40,0:10:06.10,Default,,0,0,0,,WHEN THIS THING\N BLOWS UP IN YOUR FACE.
+Dialogue: 0,0:10:06.11,0:10:07.54,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:10:07.54,0:10:08.81,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:10:10.78,0:10:12.15,Default,,0,0,0,,HEY.
+Dialogue: 0,0:10:12.15,0:10:13.28,Default,,0,0,0,,YOU'RE HOME LATE.
+Dialogue: 0,0:10:13.28,0:10:15.61,Default,,0,0,0,,YEAH, DR. OLIVER\N              GAVE ME A RIDE.
+Dialogue: 0,0:10:15.62,0:10:17.19,Default,,0,0,0,,HAD A LITTLE\N                 CAR TROUBLE.
+Dialogue: 0,0:10:17.18,0:10:18.78,Default,,0,0,0,,I SEE.
+Dialogue: 0,0:10:18.78,0:10:22.28,Default,,0,0,0,,DAD, HOW COME YOU AND HE\N        DON'T HANG OUT ANYMORE?
+Dialogue: 0,0:10:22.29,0:10:24.39,Default,,0,0,0,,I MEAN, I THOUGHT\N     YOU GUYS WERE GOOD FRIENDS.
+Dialogue: 0,0:10:24.39,0:10:27.29,Default,,0,0,0,,TRENT, YOU'LL FIND\N THAT AS YOU GROW UP,
+Dialogue: 0,0:10:27.29,0:10:29.86,Default,,0,0,0,,DIFFERENT PEOPLE COME IN\N  AND OUT OF YOUR LIFE.
+Dialogue: 0,0:10:29.86,0:10:31.59,Default,,0,0,0,,DR. OLIVER AND I\N    HAD OUR TIME,
+Dialogue: 0,0:10:31.60,0:10:33.43,Default,,0,0,0,,AND NOW WE'VE...
+Dialogue: 0,0:10:33.43,0:10:35.86,Default,,0,0,0,,BOTH MOVED ON\N TO DIFFERENT THINGS.
+Dialogue: 0,0:10:35.87,0:10:37.14,Default,,0,0,0,,I SEE.
+Dialogue: 0,0:10:37.14,0:10:38.47,Default,,0,0,0,,AND SPEAKING OF MOVING ON,
+Dialogue: 0,0:10:38.47,0:10:40.14,Default,,0,0,0,,I THINK I'VE FOUND\NA SOLUTION TO YOUR DILEMMA.
+Dialogue: 0,0:10:40.14,0:10:41.94,Default,,0,0,0,,MY DILEMMA?
+Dialogue: 0,0:10:41.94,0:10:43.57,Default,,0,0,0,,YEAH, THE CYBERCAFE.
+Dialogue: 0,0:10:43.58,0:10:45.15,Default,,0,0,0,,I'VE DECIDED TO BUY IT.
+Dialogue: 0,0:10:45.15,0:10:46.48,Default,,0,0,0,,WHAT?
+Dialogue: 0,0:10:46.48,0:10:47.75,Default,,0,0,0,,A SIMPLE "THANK YOU"\N  WILL BE JUST FINE.
+Dialogue: 0,0:10:47.75,0:10:49.88,Default,,0,0,0,,BUT, DAD, WHY'D YOU --
+Dialogue: 0,0:10:49.88,0:10:51.51,Default,,0,0,0,,I MEAN -- HOW?
+Dialogue: 0,0:10:51.52,0:10:55.02,Default,,0,0,0,,WELL, IT SEEMS THE CAFE IS\NON LAND LEASED FROM THE CITY,
+Dialogue: 0,0:10:55.02,0:10:57.89,Default,,0,0,0,,SO WHOEVER OWNS THE LAND\N DECIDES WHAT GOES THERE,
+Dialogue: 0,0:10:57.89,0:11:01.29,Default,,0,0,0,,AND NOW I OWN THE LAND.
+Dialogue: 0,0:11:01.29,0:11:04.26,Default,,0,0,0,,WHAT ABOUT HAYLEY?
+Dialogue: 0,0:11:04.26,0:11:06.16,Default,,0,0,0,,SHE'S MY BOSS,
+Dialogue: 0,0:11:06.17,0:11:07.17,Default,,0,0,0,,MY FRIEND.
+Dialogue: 0,0:11:07.17,0:11:08.50,Default,,0,0,0,,SHE'S YOUR FRIEND, YES.
+Dialogue: 0,0:11:08.50,0:11:10.40,Default,,0,0,0,,BOSS, DEFINITELY NOT.
+Dialogue: 0,0:11:10.40,0:11:12.57,Default,,0,0,0,,THAT WILL SOON BE YOU.
+Dialogue: 0,0:11:12.57,0:11:14.60,Default,,0,0,0,,I DON'T WANT\N           TO RUN THE CYBERCAFE.
+Dialogue: 0,0:11:14.61,0:11:16.98,Default,,0,0,0,,I MEAN, I BARELY HAVE\N   ENOUGH TIME TO WORK THERE NOW
+Dialogue: 0,0:11:16.98,0:11:18.58,Default,,0,0,0,,BETWEEN MY DRAWING\N                 AND SCHOOL.
+Dialogue: 0,0:11:18.58,0:11:20.28,Default,,0,0,0,,TRENT, I MIGHT BE\N  IMAGINING THINGS,
+Dialogue: 0,0:11:20.28,0:11:22.55,Default,,0,0,0,,BUT YOU SOUND\NAMAZINGLY UNGRATEFUL.
+Dialogue: 0,0:11:22.55,0:11:24.22,Default,,0,0,0,,THIS ISN'T WHAT I WANT.
+Dialogue: 0,0:11:24.22,0:11:25.59,Default,,0,0,0,,DOESN'T THAT COUNT\N                FOR ANYTHING?
+Dialogue: 0,0:11:25.59,0:11:27.09,Default,,0,0,0,,LOOK, OF COURSE\N    IT DOES, OKAY?
+Dialogue: 0,0:11:27.09,0:11:28.96,Default,,0,0,0,,I'VE ALREADY FACTORED THAT\N     INTO MY DECISION,
+Dialogue: 0,0:11:28.96,0:11:30.83,Default,,0,0,0,,AND IN THE END, I'VE DECIDED\N  IT'S WHAT'S BEST FOR YOU.
+Dialogue: 0,0:11:30.82,0:11:32.25,Default,,0,0,0,,IT'S WHAT'S BEST\N        FOR US
+Dialogue: 0,0:11:32.26,0:11:34.39,Default,,0,0,0,,AS A FAMILY.
+Dialogue: 0,0:11:34.39,0:11:37.22,Default,,0,0,0,,[ Sighs ] I DON'T BELIEVE IT.
+Dialogue: 0,0:11:37.23,0:11:39.93,Default,,0,0,0,,JUNK MAIL?\NI WISH. CHECK THIS OUT.
+Dialogue: 0,0:11:39.93,0:11:42.06,Default,,0,0,0,,WHAT'S IT SAY?
+Dialogue: 0,0:11:42.07,0:11:43.90,Default,,0,0,0,,A LETTER FROM THE CITY.
+Dialogue: 0,0:11:43.90,0:11:45.53,Default,,0,0,0,,IT SEEMS AS OF TOMORROW,\N  I HAVE A NEW LANDLORD.
+Dialogue: 0,0:11:45.54,0:11:47.24,Default,,0,0,0,,NOT JUST ANY LANDLORD.
+Dialogue: 0,0:11:47.24,0:11:48.84,Default,,0,0,0,,ANTON MERCER.
+Dialogue: 0,0:11:48.84,0:11:50.81,Default,,0,0,0,,HE'S GOING TO REBUILD\N   THE WHOLE CAFE,
+Dialogue: 0,0:11:50.81,0:11:51.94,Default,,0,0,0,,AND HE'S GOING\N    TO REPLACE ME.
+Dialogue: 0,0:11:51.94,0:11:53.81,Default,,0,0,0,,WITH WHO?
+Dialogue: 0,0:11:55.75,0:11:56.95,Default,,0,0,0,,SO YOU'VE HEARD.
+Dialogue: 0,0:11:56.95,0:11:58.58,Default,,0,0,0,,SO WHAT'S THE DEAL, MAN?
+Dialogue: 0,0:11:58.59,0:11:59.86,Default,,0,0,0,,ONE ROUGH DAY AT THE OFFICE,
+Dialogue: 0,0:11:59.85,0:12:01.35,Default,,0,0,0,,SO YOUR RICH DADDY\N   BUYS IT FOR YOU?
+Dialogue: 0,0:12:01.35,0:12:03.05,Default,,0,0,0,,IT'S NOT LIKE THAT. I HAD\N        NOTHING TO DO WITH THIS.
+Dialogue: 0,0:12:03.06,0:12:05.33,Default,,0,0,0,,LOOK, I GOT A FRIEND\N          AT CITY HALL.
+Dialogue: 0,0:12:05.33,0:12:06.80,Default,,0,0,0,,I MEAN, MAYBE WE CAN\N        CHECK OUT THE DEAL
+Dialogue: 0,0:12:06.79,0:12:08.12,Default,,0,0,0,,AND SEE IF MERCER\N        MISSED SOMETHING.
+Dialogue: 0,0:12:08.13,0:12:09.80,Default,,0,0,0,,LOOK, YOU'VE KNOWN MY DAD\N              LONG ENOUGH
+Dialogue: 0,0:12:09.80,0:12:11.37,Default,,0,0,0,,TO KNOW\N       HE DOESN'T MAKE MISTAKES.
+Dialogue: 0,0:12:11.36,0:12:13.66,Default,,0,0,0,,NO, I'VE KNOWN YOUR DAD\N LONG ENOUGH TO KNOW HE DOES.
+Dialogue: 0,0:12:13.67,0:12:14.74,Default,,0,0,0,,COME ON, ETHAN.
+Dialogue: 0,0:12:14.73,0:12:16.86,Default,,0,0,0,,WELL, WAIT.\N             I'M GOING WITH YOU.
+Dialogue: 0,0:12:16.87,0:12:18.24,Default,,0,0,0,,THIS IS BECAUSE OF ME.
+Dialogue: 0,0:12:18.24,0:12:19.84,Default,,0,0,0,,I'LL DO WHATEVER IT TAKES\N              TO FIX THIS.
+Dialogue: 0,0:12:19.84,0:12:22.14,Default,,0,0,0,,CITY HALL, HERE WE COME.
+Dialogue: 0,0:12:23.81,0:12:24.94,Default,,0,0,0,,DID YOU HEAR THAT?
+Dialogue: 0,0:12:24.94,0:12:26.24,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:12:26.25,0:12:28.45,Default,,0,0,0,,I MEAN, IT REALLY MAKES YOU\N FEEL LIKE GOING OUT THERE
+Dialogue: 0,0:12:28.45,0:12:30.82,Default,,0,0,0,,AND FIGHTING\N  FOR WHAT'S RIGHT.
+Dialogue: 0,0:12:30.82,0:12:31.95,Default,,0,0,0,,HUH?
+Dialogue: 0,0:12:31.95,0:12:33.25,Default,,0,0,0,,OH, RIGHT,\N     THE REPORT.
+Dialogue: 0,0:12:33.25,0:12:34.98,Default,,0,0,0,,YEAH, YO, WE SHOULD\N PROBABLY GET DOWN THERE FIRST.
+Dialogue: 0,0:12:34.99,0:12:36.42,Default,,0,0,0,,YEAH, THIS IS PERFECT.
+Dialogue: 0,0:12:36.42,0:12:38.02,Default,,0,0,0,,IT'S GOT GOVERNMENT,\N               IT'S GOT ACTION.
+Dialogue: 0,0:12:38.02,0:12:40.12,Default,,0,0,0,,ONLY THING IS,\N  WHAT DO YOU WEAR TO CITY HALL?
+Dialogue: 0,0:12:40.13,0:12:42.00,Default,,0,0,0,,I MEAN, IS IT DRESSY?
+Dialogue: 0,0:12:41.99,0:12:42.92,Default,,0,0,0,,MM.
+Dialogue: 0,0:12:47.00,0:12:48.40,Default,,0,0,0,,MAN, I HOPE THERE'S SOMETHING\N          WE CAN DO.
+Dialogue: 0,0:12:48.40,0:12:49.73,Default,,0,0,0,,ME TOO.
+Dialogue: 0,0:12:49.74,0:12:52.11,Default,,0,0,0,,DR. OLIVER, MY OFFICE SAID\N   YOU WERE COMING DOWN.
+Dialogue: 0,0:12:52.10,0:12:53.93,Default,,0,0,0,,COUNCILWOMAN SANCHEZ,
+Dialogue: 0,0:12:53.94,0:12:55.81,Default,,0,0,0,,THANKS FOR TAKING THE TIME\N             TO TALK TO US.
+Dialogue: 0,0:12:59.01,0:13:00.98,Default,,0,0,0,,WHOA!\N   [ GASPS ]
+Dialogue: 0,0:13:00.98,0:13:02.35,Default,,0,0,0,,THERE.\N            I SEE THEM.
+Dialogue: 0,0:13:08.99,0:13:11.12,Default,,0,0,0,,I WILL\N         MAKE YOU PROUD, FATHER.
+Dialogue: 0,0:13:14.73,0:13:16.70,Default,,0,0,0,,DO IT.
+Dialogue: 0,0:13:16.70,0:13:19.57,Default,,0,0,0,,TRENT, TAKE COUNCILWOMAN SANCHEZ\N        WHERE IT'S SAFE!\N   YOU GOT IT.
+Dialogue: 0,0:13:19.57,0:13:21.20,Default,,0,0,0,,COME ON!
+Dialogue: 0,0:13:21.20,0:13:23.60,Default,,0,0,0,,YOO-HOO, COUNCIL LADY!
+Dialogue: 0,0:13:23.60,0:13:24.80,Default,,0,0,0,,CASSIDY CORNELL --\N       WE WERE HERE FIRST!
+Dialogue: 0,0:13:24.80,0:13:26.00,Default,,0,0,0,,INTRUDERS.
+Dialogue: 0,0:13:26.01,0:13:27.44,Default,,0,0,0,,HUH?
+Dialogue: 0,0:13:32.85,0:13:35.25,Default,,0,0,0,,AAH. OH.
+Dialogue: 0,0:13:35.25,0:13:37.69,Default,,0,0,0,,THIS IS WHY\N        I HATE BULLETINS!
+Dialogue: 0,0:13:37.68,0:13:41.01,Default,,0,0,0,,LET'S GET OUT OF HERE.\N             COME ON.
+Dialogue: 0,0:13:45.26,0:13:47.96,Default,,0,0,0,,THIS IS SAFE.
+Dialogue: 0,0:13:47.96,0:13:50.53,Default,,0,0,0,,THANK YOU SO MUCH.
+Dialogue: 0,0:13:50.53,0:13:52.80,Default,,0,0,0,,IF THERE'S EVER ANYTHING\N   I CAN DO FOR YOU...
+Dialogue: 0,0:13:52.80,0:13:54.97,Default,,0,0,0,,ACTUALLY, I'D LIKE\N               TO SPEAK TO YOU
+Dialogue: 0,0:13:54.97,0:13:56.47,Default,,0,0,0,,ABOUT HAYLEY'S CYBERSPACE.
+Dialogue: 0,0:13:56.47,0:13:57.54,Default,,0,0,0,,UH-HUH.
+Dialogue: 0,0:13:59.37,0:14:01.30,Default,,0,0,0,,MY FATHER ANTON MERCER --
+Dialogue: 0,0:14:01.31,0:14:04.28,Default,,0,0,0,,HE'S MAKING\N             A TERRIBLE MISTAKE.
+Dialogue: 0,0:14:15.32,0:14:17.02,Default,,0,0,0,,YOUR SON GOT A LOT STRONGER.
+Dialogue: 0,0:14:17.02,0:14:19.62,Default,,0,0,0,,THEY GROW UP SO FAST,\N                DON'T THEY?
+Dialogue: 0,0:14:19.63,0:14:23.06,Default,,0,0,0,,WE HEARD YOU GUYS\N  WERE HERE TO FIGHT CITY HALL.
+Dialogue: 0,0:14:23.06,0:14:24.33,Default,,0,0,0,,THEY MUST HAVE MEANT\N           FIGHT IN FRONT OF IT.
+Dialogue: 0,0:14:24.33,0:14:26.13,Default,,0,0,0,,YOU GUYS READY?
+Dialogue: 0,0:14:26.13,0:14:27.93,Default,,0,0,0,,READY.\N                          READY.
+Dialogue: 0,0:14:27.93,0:14:31.00,Default,,0,0,0,,All: DINO THUNDER --\N          POWER UP. HA.
+Dialogue: 0,0:14:39.51,0:14:41.81,Default,,0,0,0,,TYRANNO DRONES,\N                   ATTACK!
+Dialogue: 0,0:14:41.81,0:14:44.04,Default,,0,0,0,,DESTROY THEM.
+Dialogue: 0,0:14:44.05,0:14:45.08,Default,,0,0,0,,THUNDER MAX SABER!
+Dialogue: 0,0:15:16.45,0:15:18.52,Default,,0,0,0,,HYAH! PTERA GRIPS!\N             COME ON!
+Dialogue: 0,0:15:28.33,0:15:30.40,Default,,0,0,0,,INCOMING!
+Dialogue: 0,0:15:41.37,0:15:43.84,Default,,0,0,0,,FIRE RING!
+Dialogue: 0,0:15:46.91,0:15:48.24,Default,,0,0,0,,HEY, ZELTRAX,
+Dialogue: 0,0:15:48.25,0:15:50.52,Default,,0,0,0,,YOU'RE SENDING YOUR SON\NTO DO WHAT YOU COULDN'T?
+Dialogue: 0,0:15:50.52,0:15:52.32,Default,,0,0,0,,I WILL TAKE YOU MYSELF.
+Dialogue: 0,0:15:54.22,0:15:56.22,Default,,0,0,0,,GOLDEN ROD,\N               ATTACK THE CITY.
+Dialogue: 0,0:15:56.22,0:15:58.05,Default,,0,0,0,,YES, FATHER.
+Dialogue: 0,0:16:03.56,0:16:05.23,Default,,0,0,0,,I'M LARGER THAN LIFE!
+Dialogue: 0,0:16:05.23,0:16:06.46,Default,,0,0,0,,WHOA!\N  HE'S BIG!
+Dialogue: 0,0:16:06.47,0:16:09.07,Default,,0,0,0,,I'M GONNA\N      ROCK THIS CITY! YEAH!
+Dialogue: 0,0:16:09.07,0:16:12.77,Default,,0,0,0,,THAT'S OUR CUE.\N         BRACHIO, DO YOUR THING!
+Dialogue: 0,0:16:22.82,0:16:24.55,Default,,0,0,0,,DINO RANGERS!\N                      GO!
+Dialogue: 0,0:16:36.53,0:16:39.53,Default,,0,0,0,,All: THUNDERSAURUS MEGAZORD!
+Dialogue: 0,0:16:39.53,0:16:40.66,Default,,0,0,0,,HYAH!
+Dialogue: 0,0:16:40.67,0:16:42.10,Default,,0,0,0,,BRING IT ON!
+Dialogue: 0,0:16:44.20,0:16:45.70,Default,,0,0,0,,HE DOESN'T LOOK\N         SO BIG ANYMORE.
+Dialogue: 0,0:16:45.71,0:16:47.44,Default,,0,0,0,,LET'S TAKE CARE\N        OF BUSINESS, GUYS.
+Dialogue: 0,0:16:58.82,0:17:01.19,Default,,0,0,0,,PREPARE TO BE DESTROYED\N          BY GOLDEN ROD!
+Dialogue: 0,0:17:01.19,0:17:02.86,Default,,0,0,0,,HA HA HA HA HA!
+Dialogue: 0,0:17:15.60,0:17:17.13,Default,,0,0,0,,GIVE IT UP, ZELTRAX!
+Dialogue: 0,0:17:17.14,0:17:18.11,Default,,0,0,0,,NEVER!
+Dialogue: 0,0:17:22.21,0:17:25.21,Default,,0,0,0,,THAT'S NOT MY ONLY TRICK.
+Dialogue: 0,0:17:27.38,0:17:29.15,Default,,0,0,0,,SAY GOODBYE, RANGERS!
+Dialogue: 0,0:17:47.33,0:17:49.10,Default,,0,0,0,,VENGEANCE SHALL BE MINE\N        AT LAST.
+Dialogue: 0,0:17:49.10,0:17:50.67,Default,,0,0,0,,YOU KEEP TALKING\N         ABOUT VENGEANCE.
+Dialogue: 0,0:17:50.67,0:17:52.64,Default,,0,0,0,,YOU SURE\N      YOU GOT THE RIGHT GUY?
+Dialogue: 0,0:17:52.64,0:17:55.37,Default,,0,0,0,,I KNOW THAT YOU ARE\N        MY SWORN ENEMY FOR LIFE.
+Dialogue: 0,0:17:55.37,0:17:58.11,Default,,0,0,0,,I SERIOUSLY DON'T KNOW\N WHAT YOU'RE TALKING ABOUT.
+Dialogue: 0,0:17:58.11,0:17:59.88,Default,,0,0,0,,THEN I WILL\N              EXPLAIN IT TO YOU
+Dialogue: 0,0:17:59.88,0:18:03.82,Default,,0,0,0,,AFTER I MAKE YOU WATCH MY SON\N  DESTROY YOUR BELOVED STUDENTS.
+Dialogue: 0,0:18:03.82,0:18:05.59,Default,,0,0,0,,SORRY, NOT GOING\N      TO HAPPEN!
+Dialogue: 0,0:18:10.19,0:18:12.69,Default,,0,0,0,,NOBODY MESSES\N  WITH MY STUDENTS!
+Dialogue: 0,0:18:12.69,0:18:14.69,Default,,0,0,0,,LATER DAYS, ZELTRAX!
+Dialogue: 0,0:18:16.93,0:18:19.36,Default,,0,0,0,,WAIT! AAH!
+Dialogue: 0,0:18:19.37,0:18:22.20,Default,,0,0,0,,COME BACK AND FIGHT!\N                   AAH! AW.
+Dialogue: 0,0:18:27.31,0:18:28.64,Default,,0,0,0,,HUH?\N           IT'S DR. O.!
+Dialogue: 0,0:18:33.81,0:18:37.21,Default,,0,0,0,,BRACHIO STAFF!\N           WIND STRIKE!
+Dialogue: 0,0:18:41.95,0:18:43.62,Default,,0,0,0,,EARTHQUAKE!
+Dialogue: 0,0:18:43.62,0:18:45.52,Default,,0,0,0,,STRIKE NOW!
+Dialogue: 0,0:18:45.52,0:18:47.45,Default,,0,0,0,,AAH! NO!
+Dialogue: 0,0:18:47.46,0:18:49.73,Default,,0,0,0,,YEAH!\N SWEET!\N                      ALL RIGHT!
+Dialogue: 0,0:18:51.53,0:18:53.76,Default,,0,0,0,,FIRE STRIKE! READY!
+Dialogue: 0,0:18:56.57,0:18:59.01,Default,,0,0,0,,FULL POWER!
+Dialogue: 0,0:18:59.01,0:19:00.71,Default,,0,0,0,,AAH!
+Dialogue: 0,0:19:05.78,0:19:06.88,Default,,0,0,0,,All: YEAH!
+Dialogue: 0,0:19:06.88,0:19:08.75,Default,,0,0,0,,YOU WERE THE ONLY FAMILY
+Dialogue: 0,0:19:08.75,0:19:10.25,Default,,0,0,0,,I HAVE EVER KNOWN.
+Dialogue: 0,0:19:10.25,0:19:14.12,Default,,0,0,0,,I WILL HAVE MY REVENGE UPON YOU,\N        DR. TOMMY OLIVER!
+Dialogue: 0,0:19:17.29,0:19:18.66,Default,,0,0,0,,DAD, WE NEED TO TALK.
+Dialogue: 0,0:19:18.66,0:19:19.86,Default,,0,0,0,,YOU'RE NOT GOING TO BE HAPPY,
+Dialogue: 0,0:19:19.86,0:19:21.93,Default,,0,0,0,,BUT THERE'S SOMETHING\N     I'VE DONE.
+Dialogue: 0,0:19:25.00,0:19:26.27,Default,,0,0,0,,HUH?
+Dialogue: 0,0:19:28.63,0:19:30.23,Default,,0,0,0,,WHAT IS IT?
+Dialogue: 0,0:19:38.18,0:19:40.55,Default,,0,0,0,,OKAY, LET'S GET\N      THESE WALLS TORN OUT.
+Dialogue: 0,0:19:40.55,0:19:42.35,Default,,0,0,0,,WE CAN SAVE\N          THE COMPUTERS.
+Dialogue: 0,0:19:42.35,0:19:44.95,Default,,0,0,0,,HANG ON.\N           YOU DON'T OWN IT YET.
+Dialogue: 0,0:19:44.95,0:19:46.15,Default,,0,0,0,,HAYLEY.
+Dialogue: 0,0:19:46.15,0:19:47.78,Default,,0,0,0,,YOU KNOW, AS MUCH\N AS I HATE TO SAY THIS,
+Dialogue: 0,0:19:47.79,0:19:49.36,Default,,0,0,0,,YOU REALLY CAN'T\N   FIGHT CITY HALL.
+Dialogue: 0,0:19:49.36,0:19:51.96,Default,,0,0,0,,I WOULDN'T BE SO SURE\N            OF THAT, DR. MERCER.
+Dialogue: 0,0:19:51.96,0:19:53.86,Default,,0,0,0,,AHEM.
+Dialogue: 0,0:19:53.86,0:19:55.46,Default,,0,0,0,,MY NAME\N       IS ELEANOR SANCHEZ,
+Dialogue: 0,0:19:55.46,0:19:57.36,Default,,0,0,0,,COUNCILWOMAN\N      FOR THE 33rd DISTRICT.
+Dialogue: 0,0:19:57.36,0:19:59.86,Default,,0,0,0,,IT IS WITH GREAT PLEASURE
+Dialogue: 0,0:19:59.87,0:20:01.74,Default,,0,0,0,,I INFORM YOU\N      THAT THE CITY COUNCIL
+Dialogue: 0,0:20:01.73,0:20:04.43,Default,,0,0,0,,HAS VOTED TO PUT YOUR PURCHASE\N      OF THIS LAND ON HOLD.
+Dialogue: 0,0:20:04.44,0:20:06.31,Default,,0,0,0,,YOU'RE A PART OF THIS?
+Dialogue: 0,0:20:06.31,0:20:09.14,Default,,0,0,0,,ACTUALLY, WE HAD\N        YOUR SON TO THANK.
+Dialogue: 0,0:20:09.14,0:20:10.51,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:20:10.51,0:20:12.74,Default,,0,0,0,,HE MADE ME REALIZE\N     THAT A PLACE LIKE THIS,
+Dialogue: 0,0:20:12.75,0:20:15.32,Default,,0,0,0,,A SAFE HAVEN FOR LEARNING\N            AND INTERACTION
+Dialogue: 0,0:20:15.32,0:20:16.62,Default,,0,0,0,,FOR THE YOUTH\N              OF OUR COMMUNITY,
+Dialogue: 0,0:20:16.62,0:20:18.05,Default,,0,0,0,,IS SOMETHING\N     THAT SHOULDN'T BE DISTURBED
+Dialogue: 0,0:20:18.05,0:20:20.45,Default,,0,0,0,,OR CHANGED IN ANY WAY.
+Dialogue: 0,0:20:20.45,0:20:22.32,Default,,0,0,0,,I WAS ONLY TRYING\NTO DO WHAT'S BEST FOR MY SON.
+Dialogue: 0,0:20:22.32,0:20:23.69,Default,,0,0,0,,WELL...
+Dialogue: 0,0:20:25.39,0:20:27.09,Default,,0,0,0,,I'LL JUST BE GOING, THEN.
+Dialogue: 0,0:20:29.90,0:20:31.93,Default,,0,0,0,,[ CHEERING ]
+Dialogue: 0,0:20:31.93,0:20:35.87,Default,,0,0,0,,BRING THE CAR BACK HERE.\NTHERE'S BEEN A CHANGE OF PLANS.
+Dialogue: 0,0:20:37.20,0:20:39.00,Default,,0,0,0,,YEAH!
+Dialogue: 0,0:20:39.01,0:20:41.41,Default,,0,0,0,,WE DID IT, BABY!
+Dialogue: 0,0:20:41.41,0:20:42.78,Default,,0,0,0,,[ GROANS ]
+Dialogue: 0,0:20:44.44,0:20:47.01,Default,,0,0,0,,DUDE, YOU WON.\N                 GET IN HERE.
+Dialogue: 0,0:20:47.01,0:20:48.38,Default,,0,0,0,,OKAY,\N I'LL BE RIGHT THERE.
